@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AMAS — Associação de São Sebastião</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ─── TOAST ─── -->
+<div class="toast" id="toast"></div>
+
+<!-- ─── NAV ─── -->
+<nav>
+  <a class="nav-logo" href="#hero">
+    <div class="logo-icon"><img src="img/logo.png" alt=""></div>
+    <div class="logo-text">
+      <span class="name">AMAS</span>
+      <span class="sub">São Sebastião</span>
+    </div>
+  </a>
+  <div class="nav-links">
+    <a href="#hero">Início</a>
+    <a href="#sobre">Sobre</a>
+    <a href="#beneficios">Benefícios</a>
+    <a href="#contato">Contato</a>
+  </div>
+  <div class="nav-actions">
+    <button class="btn-theme" onclick="toggleTheme()" title="Alternar tema">🌙</button>
+    <button class="btn-login" onclick="openLoginModal()">🔐 Entrar</button>
+  </div>
+</nav>
+
+<!-- ─── HERO ─── -->
+<section id="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-grid"></div>
+  <div class="hero-content">
+    <div class="hero-badge">✦ Associação Municipal de São Sebastião</div>
+    <h1 class="hero-title">Unidos pelo<br><em>Desenvolvimento</em><br>da nossa cidade</h1>
+    <p class="hero-desc">A AMAS conecta cidadãos, empresários e a comunidade de São Sebastião em prol de um futuro mais forte, próspero e unido para todos.</p>
+    <a href="#associar" class="hero-cta">Quero me tornar um associado →</a>
+    <div class="hero-stats">
+      <div class="stat-item"><div class="stat-num">2.4k+</div><div class="stat-label">Associados</div></div>
+      <div class="stat-item"><div class="stat-num">180+</div><div class="stat-label">Empresas Parceiras</div></div>
+      <div class="stat-item"><div class="stat-num">12+</div><div class="stat-label">Anos de Atuação</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── SOBRE ─── -->
+<section id="sobre">
+  <span class="section-label">Nossa história</span>
+  <h2 class="section-title">Sobre a AMAS</h2>
+  <p class="section-desc">Uma associação criada para fortalecer laços, valorizar a comunidade e impulsionar o desenvolvimento social e econômico de São Sebastião.</p>
+  <div class="sobre-grid">
+    <div class="sobre-visual">
+      <div class="city-illustration">
+        <svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+          <defs>
+            <linearGradient id="sky" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" style="stop-color:#131B80;stop-opacity:1" />
+              <stop offset="100%" style="stop-color:#4D53A0;stop-opacity:1" />
+            </linearGradient>
+            <linearGradient id="build1" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" style="stop-color:#2d3485" />
+              <stop offset="100%" style="stop-color:#1B1F55" />
+            </linearGradient>
+          </defs>
+          <rect width="400" height="500" fill="url(#sky)"/>
+          <circle cx="50" cy="40" r="1.5" fill="white" opacity="0.7"/>
+          <circle cx="120" cy="25" r="1" fill="white" opacity="0.5"/>
+          <circle cx="200" cy="55" r="1.5" fill="white" opacity="0.6"/>
+          <circle cx="300" cy="30" r="1" fill="white" opacity="0.4"/>
+          <circle cx="360" cy="70" r="1.5" fill="white" opacity="0.8"/>
+          <circle cx="80" cy="90" r="1" fill="white" opacity="0.5"/>
+          <circle cx="340" cy="60" r="22" fill="#a5b4fc" opacity="0.3"/>
+          <circle cx="350" cy="55" r="18" fill="url(#sky)"/>
+          <rect x="0" y="220" width="60" height="280" fill="#0d1240" opacity="0.8"/>
+          <rect x="10" y="200" width="40" height="20" fill="#0d1240" opacity="0.8"/>
+          <rect x="20" y="185" width="20" height="18" fill="#0d1240" opacity="0.8"/>
+          <rect x="12" y="230" width="8" height="8" fill="#4D53A0" opacity="0.6" rx="1"/>
+          <rect x="24" y="230" width="8" height="8" fill="#6C6E84" opacity="0.4" rx="1"/>
+          <rect x="36" y="230" width="8" height="8" fill="#4D53A0" opacity="0.7" rx="1"/>
+          <rect x="12" y="248" width="8" height="8" fill="#6C6E84" opacity="0.4" rx="1"/>
+          <rect x="36" y="248" width="8" height="8" fill="#4D53A0" opacity="0.6" rx="1"/>
+          <rect x="12" y="266" width="8" height="8" fill="#4D53A0" opacity="0.8" rx="1"/>
+          <rect x="24" y="266" width="8" height="8" fill="#4D53A0" opacity="0.6" rx="1"/>
+          <rect x="120" y="160" width="160" height="340" fill="url(#build1)"/>
+          <rect x="145" y="140" width="110" height="22" fill="#1B1F55"/>
+          <rect x="185" y="110" width="30" height="32" fill="#131B80"/>
+          <rect x="195" y="90" width="10" height="22" fill="#4D53A0"/>
+          <polygon points="205,60 225,72 205,84" fill="#a5b4fc" opacity="0.8"/>
+          <rect x="130" y="175" width="20" height="14" fill="#4D53A0" opacity="0.5" rx="2"/>
+          <rect x="160" y="175" width="20" height="14" fill="#6C6E84" opacity="0.3" rx="2"/>
+          <rect x="190" y="175" width="20" height="14" fill="#4D53A0" opacity="0.6" rx="2"/>
+          <rect x="220" y="175" width="20" height="14" fill="#4D53A0" opacity="0.4" rx="2"/>
+          <rect x="250" y="175" width="20" height="14" fill="#6C6E84" opacity="0.5" rx="2"/>
+          <rect x="130" y="200" width="20" height="14" fill="#6C6E84" opacity="0.4" rx="2"/>
+          <rect x="160" y="200" width="20" height="14" fill="#4D53A0" opacity="0.7" rx="2"/>
+          <rect x="190" y="200" width="20" height="14" fill="#6C6E84" opacity="0.3" rx="2"/>
+          <rect x="220" y="200" width="20" height="14" fill="#4D53A0" opacity="0.5" rx="2"/>
+          <rect x="250" y="200" width="20" height="14" fill="#4D53A0" opacity="0.6" rx="2"/>
+          <rect x="130" y="225" width="20" height="14" fill="#4D53A0" opacity="0.6" rx="2"/>
+          <rect x="160" y="225" width="20" height="14" fill="#6C6E84" opacity="0.4" rx="2"/>
+          <rect x="190" y="225" width="20" height="14" fill="#4D53A0" opacity="0.8" rx="2"/>
+          <rect x="220" y="225" width="20" height="14" fill="#6C6E84" opacity="0.3" rx="2"/>
+          <rect x="250" y="225" width="20" height="14" fill="#4D53A0" opacity="0.5" rx="2"/>
+          <rect x="148" y="252" width="104" height="28" fill="#4D53A0" rx="4" opacity="0.9"/>
+          <text x="200" y="271" fill="white" text-anchor="middle" font-family="serif" font-size="16" font-weight="bold" letter-spacing="3">AMAS</text>
+          <rect x="130" y="292" width="20" height="14" fill="#6C6E84" opacity="0.4" rx="2"/>
+          <rect x="160" y="292" width="20" height="14" fill="#4D53A0" opacity="0.6" rx="2"/>
+          <rect x="190" y="292" width="20" height="14" fill="#6C6E84" opacity="0.4" rx="2"/>
+          <rect x="220" y="292" width="20" height="14" fill="#4D53A0" opacity="0.7" rx="2"/>
+          <rect x="250" y="292" width="20" height="14" fill="#6C6E84" opacity="0.3" rx="2"/>
+          <rect x="180" y="440" width="40" height="60" fill="#0d1240" rx="3"/>
+          <circle cx="215" cy="472" r="3" fill="#4D53A0"/>
+          <rect x="310" y="240" width="90" height="260" fill="#0d1240" opacity="0.85"/>
+          <rect x="320" y="220" width="70" height="22" fill="#0d1240" opacity="0.85"/>
+          <rect x="320" y="255" width="12" height="10" fill="#4D53A0" opacity="0.5" rx="1"/>
+          <rect x="338" y="255" width="12" height="10" fill="#6C6E84" opacity="0.4" rx="1"/>
+          <rect x="356" y="255" width="12" height="10" fill="#4D53A0" opacity="0.6" rx="1"/>
+          <rect x="374" y="255" width="12" height="10" fill="#4D53A0" opacity="0.4" rx="1"/>
+          <rect x="320" y="274" width="12" height="10" fill="#6C6E84" opacity="0.4" rx="1"/>
+          <rect x="338" y="274" width="12" height="10" fill="#4D53A0" opacity="0.6" rx="1"/>
+          <rect x="356" y="274" width="12" height="10" fill="#6C6E84" opacity="0.3" rx="1"/>
+          <rect x="0" y="490" width="400" height="12" fill="#0a0d28"/>
+          <rect x="95" y="390" width="3" height="100" fill="#2A2A33"/>
+          <rect x="85" y="390" width="13" height="4" fill="#4D53A0" rx="1"/>
+          <circle cx="92" cy="392" r="4" fill="#a5b4fc" opacity="0.6"/>
+          <rect x="295" y="400" width="3" height="90" fill="#2A2A33"/>
+          <rect x="285" y="400" width="13" height="4" fill="#4D53A0" rx="1"/>
+          <circle cx="292" cy="402" r="4" fill="#a5b4fc" opacity="0.6"/>
+        </svg>
+      </div>
+    </div>
+    <div class="mvv-cards">
+      <div class="mvv-card"><div class="mvv-icon">🎯</div><h4>Nossa Missão</h4><p>Fortalecer os laços comunitários de São Sebastião, promovendo desenvolvimento social, cultural e econômico por meio da união e cooperação entre cidadãos e empresas parceiras.</p></div>
+      <div class="mvv-card"><div class="mvv-icon">🔭</div><h4>Nossa Visão</h4><p>Ser reconhecida como a principal associação de desenvolvimento comunitário de São Sebastião, referência em gestão transparente, inclusão e impacto social positivo.</p></div>
+      <div class="mvv-card"><div class="mvv-icon">💎</div><h4>Nossos Valores</h4><p>Transparência, solidariedade, responsabilidade, inovação e respeito à diversidade. Acreditamos que juntos somos mais fortes e capazes de transformar nossa realidade.</p></div>
+      <div class="mvv-card"><div class="mvv-icon">📍</div><h4>Nossa Atuação</h4><p>Presente em toda a cidade de São Sebastião — DF, a AMAS conecta comunidades, apoia empreendedores locais e viabiliza benefícios reais para todos os nossos associados.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── BENEFÍCIOS ─── -->
+<section id="beneficios">
+  <span class="section-label">Por que se associar</span>
+  <h2 class="section-title">Benefícios de ser sócio</h2>
+  <p class="section-desc">Como associado da AMAS, você faz parte de uma rede de apoio mútuo que transforma a cidade.</p>
+  <div class="benefits-grid">
+    <div class="benefit-card"><div class="benefit-icon">🤝</div><h3>Participação em Projetos</h3><p>Acesse projetos sociais, culturais e de capacitação promovidos pela AMAS em parceria com entidades públicas e privadas de São Sebastião.</p></div>
+    <div class="benefit-card"><div class="benefit-icon">🏙️</div><h3>Fortalecimento Comunitário</h3><p>Integre-se a uma rede de cidadãos comprometidos com o desenvolvimento coletivo, com voz ativa nas decisões que impactam a nossa cidade.</p></div>
+    <div class="benefit-card"><div class="benefit-icon">🏪</div><h3>Descontos em Empresas Parceiras</h3><p>Associados regulares têm acesso a descontos exclusivos em mais de 180 empresas parceiras locais, do comércio ao setor de serviços.</p></div>
+    <div class="benefit-card"><div class="benefit-icon">🏆</div><h3>Reconhecimento como Associado</h3><p>Receba sua carteira de associado, certificados de participação e seja destacado nas ações e publicações da AMAS.</p></div>
+    <div class="benefit-card"><div class="benefit-icon">📊</div><h3>Área do Associado</h3><p>Gerencie suas contribuições, acompanhe sua situação financeira e envie comprovantes diretamente pela plataforma digital.</p></div>
+    <div class="benefit-card"><div class="benefit-icon">🌐</div><h3>Rede de Networking</h3><p>Conecte-se com empresários, profissionais e lideranças comunitárias em eventos e encontros exclusivos para associados.</p></div>
+  </div>
+</section>
+
+<!-- ─── FORMULÁRIO ASSOCIAÇÃO ─── -->
+<section id="associar">
+  <span class="section-label">Faça parte</span>
+  <h2 class="section-title">Quero me tornar um associado</h2>
+  <p class="section-desc">Preencha o formulário abaixo e nossa equipe analisará sua solicitação em breve.</p>
+  <div class="form-wrap">
+    <div id="assoc-form">
+      <div class="form-grid">
+        <div class="form-group full"><label>Nome completo *</label><input type="text" id="f-nome" placeholder="Seu nome completo"></div>
+        <div class="form-group"><label>CPF *</label><input type="text" id="f-cpf" placeholder="000.000.000-00" maxlength="14" oninput="maskCPF(this)"></div>
+        <div class="form-group"><label>Data de nascimento *</label><input type="date" id="f-nasc"></div>
+        <div class="form-group"><label>Telefone *</label><input type="text" id="f-tel" placeholder="(61) 9 0000-0000"></div>
+        <div class="form-group"><label>E-mail *</label><input type="email" id="f-email" placeholder="seu@email.com"></div>
+        <div class="form-group full"><label>Endereço completo *</label><input type="text" id="f-end" placeholder="Rua, número, bairro – São Sebastião/DF"></div>
+        <div class="form-group"><label>Profissão *</label><input type="text" id="f-prof" placeholder="Sua profissão"></div>
+        <div class="form-group full"><label>Motivo para se associar *</label><textarea id="f-motivo" placeholder="Descreva por que deseja fazer parte da AMAS..."></textarea></div>
+      </div>
+      <button class="btn-submit" onclick="enviarFormAssoc()">Enviar solicitação</button>
+    </div>
+    <div class="form-success" id="assoc-success"><div class="check">✅</div><h3>Solicitação enviada!</h3><p>Sua solicitação foi enviada com sucesso.<br>A equipe da AMAS analisará seu cadastro e entrará em contato em breve.</p></div>
+  </div>
+</section>
+
+<!-- ─── CONTATO ─── -->
+<section id="contato">
+  <span class="section-label">Fale conosco</span>
+  <h2 class="section-title">Entre em Contato</h2>
+  <p class="section-desc">Nossa equipe está à disposição para responder dúvidas, receber sugestões e apoiar nossa comunidade.</p>
+  <div class="contact-grid">
+    <div class="contact-info">
+      <div class="contact-item"><div class="contact-item-icon">📍</div><div class="contact-item-text"><h4>Endereço</h4><p>Quadra Central, São Sebastião – DF<br>CEP: 71690-000</p></div></div>
+      <div class="contact-item"><div class="contact-item-icon">📞</div><div class="contact-item-text"><h4>Telefone / WhatsApp</h4><p>(61) 3000-0000<br>(61) 9 9000-0000</p></div></div>
+      <div class="contact-item"><div class="contact-item-icon">📧</div><div class="contact-item-text"><h4>E-mail</h4><p>contato@amas-saosebastiao.org.br</p></div></div>
+      <div class="contact-item"><div class="contact-item-icon">🕐</div><div class="contact-item-text"><h4>Horário de Atendimento</h4><p>Segunda a Sexta: 8h às 18h<br>Sábado: 8h às 12h</p></div></div>
+    </div>
+    <div class="contact-form-wrap">
+      <h3>Envie uma mensagem</h3>
+      <div class="form-grid" style="margin-bottom:16px">
+        <div class="form-group"><label>Nome</label><input type="text" placeholder="Seu nome"></div>
+        <div class="form-group"><label>E-mail</label><input type="email" placeholder="seu@email.com"></div>
+        <div class="form-group full"><label>Assunto</label><input type="text" placeholder="Assunto da mensagem"></div>
+        <div class="form-group full"><label>Mensagem</label><textarea style="min-height:120px" placeholder="Escreva sua mensagem..."></textarea></div>
+      </div>
+      <button class="btn-submit" onclick="showToast('Mensagem enviada com sucesso! Responderemos em breve. 📩')">Enviar mensagem</button>
+    </div>
+  </div>
+</section>
+
+<!-- ─── FOOTER ─── -->
+<footer>
+  <div class="footer-logo"><div class="logo-icon">AM</div><div class="logo-text"><span class="name" style="color:white">AMAS</span><span class="sub">São Sebastião — DF</span></div></div>
+  <div class="footer-links"><a href="#hero">Início</a><a href="#sobre">Sobre</a><a href="#beneficios">Benefícios</a><a href="#associar">Associar-se</a><a href="#contato">Contato</a></div>
+  <div class="footer-bottom"><p>© 2025 AMAS — Associação de São Sebastião. Todos os direitos reservados.</p><p style="margin-top:8px;font-size:12px;opacity:0.4">Desenvolvido com 💙 para a comunidade de São Sebastião – DF</p></div>
+</footer>
+
+<!-- ─── MODAL LOGIN ─── -->
+<div class="modal-overlay" id="loginModal">
+  <div class="modal">
+    <button class="modal-close" onclick="closeLoginModal()">✕</button>
+    <h2>Acessar Sistema</h2>
+    <p>Selecione seu perfil para continuar</p>
+    <div class="profile-tabs">
+      <div class="profile-tab active" onclick="setProfile('admin')"><span class="tab-icon">👨‍💼</span><span class="tab-label">Administrador</span></div>
+      <div class="profile-tab" onclick="setProfile('associado')"><span class="tab-icon">👤</span><span class="tab-label">Associado (Sócio)</span></div>
+      <div class="profile-tab" onclick="setProfile('empresario')"><span class="tab-icon">🏪</span><span class="tab-label">Empresário</span></div>
+    </div>
+    <div class="modal-fields">
+      <input type="text" id="login-user" placeholder="CPF ou usuário">
+      <input type="password" id="login-pass" placeholder="Senha">
+      <div class="modal-error" id="login-error">⚠️ CPF ou senha incorretos.</div>
+      <button class="btn-login-submit" onclick="fazerLogin()">Entrar →</button>
+    </div>
+    <p style="font-size:12px;color:var(--text-muted);margin-top:16px;text-align:center">Demo: Admin: <b>admin / admin123</b> | Sócio: <b>111.222.333-44 / socio123</b> | Empresário: <b>emp / emp123</b></p>
+  </div>
+</div>
+
+<!-- ─── PAINEL ADMIN ─── -->
+<div class="panel" id="panelAdmin">
+  <nav class="panel-nav"><div class="panel-nav-logo"><div class="logo-icon">AM</div><span class="panel-title">Painel Administrativo</span></div><div class="panel-user"><button class="btn-theme" onclick="toggleTheme()" title="Alternar tema">🌙</button><span class="panel-user-name">👨‍💼 Administrador</span><button class="btn-logout" onclick="logout()">Sair</button></div></nav>
+  <div class="panel-body">
+    <aside class="panel-sidebar"><div class="sidebar-menu"><button class="sidebar-item active" onclick="showAdminSection('dashboard')"><span class="icon">📊</span>Dashboard</button><button class="sidebar-item" onclick="showAdminSection('associados')"><span class="icon">👥</span>Associados</button><button class="sidebar-item" onclick="showAdminSection('financeiro')"><span class="icon">💰</span>Financeiro</button><button class="sidebar-item" onclick="showAdminSection('relatorios')"><span class="icon">📈</span>Relatórios</button></div></aside>
+    <main class="panel-main">
+      <div class="panel-section active" id="admin-dashboard"><h2 class="panel-section-title">📊 Dashboard</h2><div class="stats-cards"><div class="stat-card" data-color="blue"><div class="stat-card-num" id="sc-total">12</div><div class="stat-card-label">Total de Associados</div><div class="stat-card-icon">👥</div></div><div class="stat-card" data-color="green"><div class="stat-card-num" id="sc-regular">8</div><div class="stat-card-label">Regulares</div><div class="stat-card-icon">✅</div></div><div class="stat-card" data-color="orange"><div class="stat-card-num" id="sc-pendente">2</div><div class="stat-card-label">Pendentes</div><div class="stat-card-icon">⏳</div></div><div class="stat-card" data-color="red"><div class="stat-card-num" id="sc-inadimplente">2</div><div class="stat-card-label">Inadimplentes</div><div class="stat-card-icon">⚠️</div></div></div><div class="chart-wrap"><div class="chart-title">📊 Situação dos Associados</div><div class="chart-bars" id="chart-bars"></div></div></div>
+      <div class="panel-section" id="admin-associados"><h2 class="panel-section-title">👥 Gerenciar Associados</h2><div class="data-table-wrap"><div class="table-toolbar"><h3>Lista de Associados</h3><div class="table-actions"><input class="search-input" placeholder="🔍 Buscar por CPF ou nome..." oninput="filtrarAssociados(this.value)" id="search-assoc"><button class="btn-add" onclick="openCadastroModal()">+ Novo Associado</button></div></div><div style="overflow-x:auto"><table><thead><tr><th>Nome</th><th>CPF</th><th>Email</th><th>Matrícula</th><th>Status</th><th>Ações</th></tr></thead><tbody id="assoc-tbody"></tbody></table></div></div></div>
+      <div class="panel-section" id="admin-financeiro"><h2 class="panel-section-title">💰 Controle Financeiro</h2><div class="data-table-wrap"><div class="table-toolbar"><h3>Comprovantes Pendentes</h3></div><div style="overflow-x:auto"><table><thead><tr><th>Associado</th><th>Mês/Ano</th><th>Valor</th><th>Status</th><th>Ações</th></tr></thead><tbody id="financeiro-tbody"></tbody></table></div></div></div>
+      <div class="panel-section" id="admin-relatorios"><h2 class="panel-section-title">📈 Relatórios</h2><div class="stats-cards"><div class="stat-card" data-color="blue"><div class="stat-card-num">R$ 2.400</div><div class="stat-card-label">Arrecadado este mês</div><div class="stat-card-icon">💰</div></div><div class="stat-card" data-color="green"><div class="stat-card-num">R$ 200</div><div class="stat-card-label">Valor médio por sócio</div><div class="stat-card-icon">📊</div></div></div><div class="chart-wrap"><div class="chart-title">📊 Arrecadação mensal (R$)</div><div class="chart-bars" id="chart-relatorio"></div></div></div>
+    </main>
+  </div>
+</div>
+
+<!-- ─── MODAL CADASTRAR ASSOCIADO ─── -->
+<div class="form-modal" id="cadastroModal">
+  <div class="form-modal-box">
+    <button class="modal-close" onclick="closeCadastroModal()" style="position:absolute;top:16px;right:16px">✕</button>
+    <h3>➕ Cadastrar Novo Associado</h3>
+    <div class="form-grid">
+      <div class="form-group full"><label>Nome completo *</label><input type="text" id="c-nome" placeholder="Nome"></div>
+      <div class="form-group"><label>CPF *</label><input type="text" id="c-cpf" placeholder="000.000.000-00" maxlength="14" oninput="maskCPF(this)"></div>
+      <div class="form-group"><label>Data de nascimento</label><input type="date" id="c-nasc"></div>
+      <div class="form-group"><label>Telefone</label><input type="text" id="c-tel" placeholder="(61) 9 0000-0000"></div>
+      <div class="form-group"><label>Email</label><input type="email" id="c-email" placeholder="email@email.com"></div>
+      <div class="form-group full"><label>Endereço</label><input type="text" id="c-end" placeholder="Endereço completo"></div>
+      <div class="form-group"><label>Profissão</label><input type="text" id="c-prof" placeholder="Profissão"></div>
+      <div class="form-group"><label>Status inicial</label><select id="c-status"><option value="regular">Regular</option><option value="pendente">Pendente</option></select></div>
+    </div>
+    <button class="btn-submit" style="margin-top:20px" onclick="cadastrarAssociado()">Cadastrar Associado</button>
+  </div>
+</div>
+
+<!-- ─── PAINEL ASSOCIADO ─── -->
+<div class="panel" id="panelAssociado">
+  <nav class="panel-nav"><div class="panel-nav-logo"><div class="logo-icon">AM</div><span class="panel-title">Área do Associado</span></div><div class="panel-user"><button class="btn-theme" onclick="toggleTheme()">🌙</button><span class="panel-user-name" id="assoc-panel-name">👤 Associado</span><button class="btn-logout" onclick="logout()">Sair</button></div></nav>
+  <div class="panel-body">
+    <aside class="panel-sidebar"><div class="sidebar-menu"><button class="sidebar-item active" onclick="showAssocSection('perfil')"><span class="icon">👤</span>Meu Perfil</button><button class="sidebar-item" onclick="showAssocSection('contribuicao')"><span class="icon">💳</span>Contribuição</button><button class="sidebar-item" onclick="showAssocSection('historico')"><span class="icon">📋</span>Histórico</button></div></aside>
+    <main class="panel-main">
+      <div class="panel-section active" id="assoc-perfil"><div id="primeiro-login-section" class="primeiro-login"><h2 class="panel-section-title">🔑 Primeiro Acesso — Defina sua senha</h2><div class="form-wrap" style="margin-top:0;max-width:480px"><div class="modal-fields"><input type="password" id="nova-senha" placeholder="Nova senha"><input type="password" id="confirma-senha" placeholder="Confirme a nova senha"><button class="btn-login-submit" onclick="definirSenha()">Definir senha e acessar</button></div></div></div><div id="perfil-normal"><h2 class="panel-section-title">👤 Meu Perfil</h2><div class="assoc-profile"><div class="assoc-avatar">👤</div><div><div class="assoc-name" id="assoc-nome-display">João da Silva</div><div class="assoc-meta"><span>📋 Matrícula: <b id="assoc-matricula-display">AMAS-001</b></span><span>📅 Desde: <b>Jan/2024</b></span></div></div><div class="assoc-status-badge" id="assoc-status-display">✅ Regular</div></div><div class="data-table-wrap"><div class="table-toolbar"><h3>Dados Pessoais</h3></div><div style="padding:24px;display:grid;grid-template-columns:1fr 1fr;gap:20px" id="assoc-dados-table"></div></div></div></div>
+      <div class="panel-section" id="assoc-contribuicao"><h2 class="panel-section-title">💳 Enviar Contribuição Mensal</h2><div class="form-wrap" style="max-width:520px;margin-top:0"><div class="form-grid"><div class="form-group"><label>Mês de referência</label><input type="month" id="contrib-mes"></div><div class="form-group"><label>Valor (R$)</label><input type="number" id="contrib-valor" placeholder="200,00" min="0"></div></div><div class="upload-area" onclick="document.getElementById('contrib-file').click()" id="uploadArea"><div class="upload-icon">📎</div><div class="upload-text">Clique para anexar comprovante</div><div class="upload-sub">Imagem ou PDF aceitos</div></div><input type="file" id="contrib-file" accept="image/*,.pdf" style="display:none" onchange="fileSelected(this)"><button class="btn-submit" style="margin-top:16px" onclick="enviarContribuicao()">Enviar comprovante</button></div></div>
+      <div class="panel-section" id="assoc-historico"><h2 class="panel-section-title">📋 Histórico de Contribuições</h2><div class="historico-list" id="historico-list"></div></div>
+    </main>
+  </div>
+</div>
+
+<!-- ─── PAINEL EMPRESÁRIO ─── -->
+<div class="panel" id="panelEmpresario">
+  <nav class="panel-nav"><div class="panel-nav-logo"><div class="logo-icon">AM</div><span class="panel-title">Portal do Empresário</span></div><div class="panel-user"><button class="btn-theme" onclick="toggleTheme()">🌙</button><span class="panel-user-name">🏪 Empresário Parceiro</span><button class="btn-logout" onclick="logout()">Sair</button></div></nav>
+  <div class="panel-body">
+    <main class="panel-main" style="display:flex;flex-direction:column;align-items:center;padding-top:60px">
+      <div class="emp-search-wrap" style="max-width:520px;width:100%"><div style="font-size:64px;margin-bottom:16px">🔍</div><h3>Consultar Situação do Associado</h3><p>Digite o CPF do associado para verificar se está apto a receber os benefícios AMAS.</p><div class="emp-search-box"><input type="text" id="emp-cpf" placeholder="000.000.000-00" maxlength="14" oninput="maskCPF(this)"><button class="btn-buscar" onclick="consultarAssociado()">Consultar</button></div><div class="emp-result" id="emp-result"><div class="emp-result-header"><h4 id="emp-result-nome">—</h4><p id="emp-result-cpf">CPF: —</p></div><div class="emp-result-body"><div class="emp-field"><label>Status Atual</label><span id="emp-result-status">—</span></div><div class="emp-field"><label>Data/hora da consulta</label><span id="emp-result-data">—</span></div></div><div class="emp-result-footer"><div class="beneficio-card" id="emp-beneficio"><span class="bc-icon">—</span><span id="emp-beneficio-text">—</span></div></div></div></div>
+    </main>
+  </div>
+</div>
+
+<script src="js/estrutura.js"></script>
+</body>
+</html>
